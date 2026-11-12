@@ -1,0 +1,9 @@
+Name,CPU_Cores,Memory_GB,Storage_GB,OS
+Server-A,4,16,256,Linux
+Server-B,8,32,512,Linux
+Server-C,2,8,128,Windows
+Server-D,16,64,1000,Linux
+Server-E,8,16,512,Windows
+Server-F,12,32,750,Linux
+Server-G,4,8,256,Windows
+Server-H,16,128,2000,Linux
