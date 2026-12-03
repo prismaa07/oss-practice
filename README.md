@@ -97,3 +97,4 @@ I asked an AI how to create a pandas filter that keeps servers with at least 32 
 
 I changed the filter to use the `Memory\_GB` column in my CSV and checked the output myself.
 
+This project is part of my Open Source Software course.
